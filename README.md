@@ -10,7 +10,7 @@ I am **Kristofer Jussmann (Ker102)**, an agent security and reliability engineer
 
 | Project | What it is | Result | Links |
 |:--|:--|:--|:--|
-| **Harneloop**<br>Active open-source alpha | Framework for improving agent harnesses: agents inspect what they produced, trace where it went wrong, test a candidate change in isolation, and keep it only if the test improves. | Agent improvement becomes a test discipline instead of trial and error; first applied to the ViperMesh Blender agent. | [Case study](https://kristoferjussmann.me/case-studies/harneloop) · [Project site](https://harneloop.kaelux.dev/) · [Repository](https://github.com/Ker102/Harneloop) |
+| **Harneloop**<br>Active open-source alpha | Framework for improving agent harnesses: agents inspect what they produced, trace where it went wrong, test a candidate change in isolation, and keep it only if the test improves. | Agent improvement becomes a test discipline instead of trial and error; first applied to the ViperMesh Blender agent. | [Case study](https://kristoferjussmann.me/case-studies/harneloop) · [Project site](https://harneloop.kaelux.org/) · [Repository](https://github.com/Ker102/Harneloop) |
 | **ViperMesh**<br>Active private product | 3D workspace with a Blender agent that works through about 130 constrained, validated tools and an MCP layer instead of writing open-ended Blender Python. | Against the Anthropic x Blender MCP baseline on the same model: faster on 6 of 7 live tasks and about 90% fewer agent tokens. | [Case study](https://kristoferjussmann.me/case-studies/vipermesh) · [Open-source connector](https://github.com/Ker102/vipermesh-blender) |
 | **nullstate-cli**<br>Active open-source alpha | Purple-team CLI that attacks Terraform-defined infrastructure in local cloud emulators, applies a deterministic fix, and replays the attack to prove the fix holds. | On AWS LocalStack the exploit worked before the fix and was blocked on replay. The verdict comes from the replay, not the model. | [Repository](https://github.com/Ker102/nullstate-cli) · [Case study](https://kristoferjussmann.me/case-studies/nullstate) |
 | **Private Secure AI Automation Platform**<br>Archived | Private n8n platform and OpenClaw personal agent on Azure Container Apps, with private networking, managed identity, passwordless CI/CD, and remote access over Tailscale. | Built and ran it, traced an idle-cost failure to my own design, tore it down with full exports, and documented a cheaper rebuild. | [Case study](https://kristoferjussmann.me/case-studies/private-azure-platform) |
@@ -36,7 +36,7 @@ I am **Kristofer Jussmann (Ker102)**, an agent security and reliability engineer
 
 **Founder, OpenRoot — present.** Non-profit developer program, community, and newsletter with 40+ members in its GitHub organization.
 
-**Founder and Lead AI Engineer, [Kaelux](https://kaelux.dev) — 2024 to present.** Research lab and consultancy for AI systems, automation, and cloud engineering work with collaborators and business clients.
+**Founder and Lead AI Engineer, [Kaelux](https://kaelux.org) — 2024 to present.** Research lab and consultancy for AI systems, automation, and cloud engineering work with collaborators and business clients.
 
 **Estonian Defence Forces — 2024 to 2025.** Completed mandatory military service while continuing technical project development.
 
