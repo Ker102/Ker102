@@ -1,5 +1,8 @@
 # Kristofer Jussmann
 
+> [!NOTE]
+> **Looking for more of my projects?** Many of them live under my **[OpenRootdev](https://github.com/OpenRootdev)** organization rather than on this profile, so check there too.
+
 I am **Kristofer Jussmann (Ker102)**, an agent security and reliability engineer based in Estonia. I make AI agents safe to run and test whether they actually work: agent harnesses and evaluation, scoped agent permissions, AI-assisted infrastructure security, and secure cloud platforms on Azure and AWS.
 
 [Projects](#featured-projects) · [Open source](#open-source-contributions) · [Case studies](https://kristoferjussmann.me/case-studies) · [Portfolio](https://kristoferjussmann.me/projects) · [Blog](https://kristoferjussmann.me/blog) · [LinkedIn](https://www.linkedin.com/in/kristofer-jussmann-ker102/) · [GitHub activity](#github-activity)
